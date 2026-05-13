@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Web</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black shadow">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+             Mi Web
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#slider">Slider</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#ajax">AJAX</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#bd">Bases de Datos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#acerca">Acerca de</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<section id="inicio" class="hero text-center text-white d-flex align-items-center">
+
+    <div class="container">
+
+        <h1 class="display-3 fw-bold">
+            Proyecto Final Programación Web
+        </h1>
+
+        <p class="lead mt-3">
+            Sistema web desarrollado con PHP, AJAX, PostgreSQL y MariaDB.
+        </p>
+
+        <button class="btn btn-primary btn-lg mt-3" onclick="mostrarSlider()">
+            Ver Slider
+        </button>
+
+    </div>
+
+</section>
+
+<section id="slider" class="container py-5 text-center text-white">
+
+    <h2 class="mb-4">
+        Carrusel Imágenes
+    </h2>
+
+    <div class="mb-4">
+
+        <button class="btn btn-primary" onclick="mostrarSubida()">
+            Subir Imagen
+        </button>
+
+        <button class="btn btn-success" onclick="mostrarSlider()">
+            Ver Slider
+        </button>
+
+    </div>
+
+    <div id="contenido" class="mt-5"></div>
+
+</section>
+
+<section id="acerca" class="container py-5 text-center text-white">
+
+    <h2>
+         Acerca del Proyecto
+    </h2>
+
+    <p class="mt-4">
+        Proyecto desarrollado para la materia de Programación Web.
+    </p>
+
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+        <span class="badge bg-primary p-2">HTML</span>
+        <span class="badge bg-success p-2">CSS</span>
+        <span class="badge bg-warning text-dark p-2">JavaScript</span>
+        <span class="badge bg-info text-dark p-2">AJAX</span>
+        <span class="badge bg-danger p-2">PHP</span>
+        <span class="badge bg-secondary p-2">MariaDB</span>
+        <span class="badge bg-success p-2">PostgreSQL</span>
+        <span class="badge bg-dark p-2">Git/GitHub</span>
+
+    </div>
+
+</section>
+
+<footer class="bg-black text-center text-white py-3">
+
+    <p class="mb-0">
+        Proyecto Final - Programación Web
+    </p>
+
+</footer>
+
+<script src="app.js?v=5"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
